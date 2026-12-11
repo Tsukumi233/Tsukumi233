@@ -1,42 +1,19 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=81D8D0&center=true&vCenter=true&random=false&width=435&lines=Hi+there!+I'm+Tsukumi+%F0%9F%91%8B;Welcome+to+my+Profile!" alt="Typing SVG" />
-</div>
+Hi, I'm Tsukumi. I work on LLM evaluation infrastructure.
 
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=Tsukumi233&color=blueviolet&style=flat-square)
-  
-</div>
+Mostly writing Python, Go, TypeScript, and C/C++. On the side, I build agent tooling, plugins, and occasional desktop or hardware utilities.
 
-## 🌟 About Me
+### Projects
 
-```kotlin
-data class Tsukumi(
-    val name: String = "Tsukumi233",
-    val role: String = "LLM Evaluation Infra",
-    val languageSpoken: List<String> = listOf("zh_CN", "en_US"),
-    val code: List<String> = listOf("Python", "C", "TypeScript", "Go"),
-    val interests: List<String> = listOf("Software Development", "AI Agent", "Open Source")
-) {
-    fun sayHi() = println("Thanks for dropping by! Feel free to collaborate or ask questions!")
-}
+- [aula-neos75-screen](https://github.com/Tsukumi233/aula-neos75-screen) - Open-source desktop controller and live screen renderer for the AULA Neos75 keyboard ([site](https://keyboard.hotaron.top/)).
+- [hotaru-code](https://github.com/Tsukumi233/hotaru-code) - Terminal and web AI coding agent with MCP and sub-agent support ([write-up](https://blog.hotaron.top/post/ji-lu-cong-ling-gou-jian-ai-coding-agent-hotaru-code/)).
+- [subagent-skills](https://github.com/Tsukumi233/subagent-skills) - Skills for delegating tasks to local Codex CLI and Claude Code sessions.
+- [astrbot_plugin_group_context_flow](https://github.com/Tsukumi233/astrbot_plugin_group_context_flow) - Persistent incremental group-chat context plugin for AstrBot.
+- [send-to-koreader](https://github.com/Tsukumi233/send-to-koreader) - Minimal Android share target and KOReader patch for pushing e-books over WebDAV.
 
-fun main() {
-    val me = Tsukumi()
-    me.sayHi()
-}
-```
+### Open Source
 
-## 🛠️ Tech Stack
+Contributions to [AstrBot](https://github.com/AstrBotDevs/AstrBot), [cc-switch](https://github.com/farion1231/cc-switch), [Animeko](https://github.com/open-ani/animeko), [OpenDS](https://github.com/Jac0b-Shi/OpenDS), and a few KOReader plugins.
 
-<div align="center">
+---
 
-  ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-  ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-  ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-  ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-  ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FF4500?style=flat-square&logo=huggingface&logoColor=white)
-  ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square)
-</div>
+Blog: [blog.hotaron.top](https://blog.hotaron.top/)
