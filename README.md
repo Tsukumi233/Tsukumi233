@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=81D8D0&center=true&vCenter=true&random=false&width=435&lines=Hi+there!+I'm+Tsukumi+%F0%9F%91%8B;Welcome+to+my+Profile!" alt="Typing SVG" />
+</div>
+
 ```kotlin
 data class Tsukumi(
     val name: String = "Tsukumi233",
