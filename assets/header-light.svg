@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="196" viewBox="0 0 800 196" role="img" aria-label="Tsukumi — Coding @ USTC">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#fafbfd"/>
+      <stop offset="100%" stop-color="#f3f6fa"/>
+    </linearGradient>
+    <linearGradient id="accent-line-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#14b8a6" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0.98"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="15%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#81D8D0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#81D8D0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-light" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#6e7781" opacity="0.14"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      .cursor { animation: blink 1.15s step-end infinite; }
+      .status-dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="1" y="1" width="798" height="194" rx="12" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="40" width="798" height="155" rx="12" fill="url(#dots-light)"/>
+  <rect x="1" y="40" width="798" height="155" rx="12" fill="url(#glow-light)"/>
+
+  <!-- Titlebar -->
+  <path d="M13 1 H787 A12 12 0 0 1 799 13 V39 H1 V13 A12 12 0 0 1 13 1 Z" fill="#f6f8fa"/>
+  <line x1="1" y1="39.5" x2="799" y2="39.5" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="80" y1="1.5" x2="720" y2="1.5" stroke="url(#accent-line-light)" stroke-width="1.5"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="22" cy="20" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="20" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="20" r="5.5" fill="#27c93f"/>
+
+  <!-- Window Tab Title -->
+  <text x="400" y="24" text-anchor="middle" class="mono" font-size="12" fill="#57606a">tsukumi@ustc — ~/profile.kt</text>
+
+  <!-- Online Pill -->
+  <rect x="676" y="10" width="106" height="20" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="690" cy="20" r="3.5" fill="#1a7f37" class="status-dot"/>
+  <text x="700" y="23.5" class="mono" font-size="10.5" fill="#24292f">USTC · live</text>
+
+  <!-- Left Content -->
+  <text x="32" y="74" class="mono" font-size="12.5"><tspan fill="#0d9488" font-weight="700">❯</tspan><tspan fill="#57606a"> whoami --verbose</tspan></text>
+
+  <text x="32" y="121" class="mono" font-size="36" font-weight="700" fill="#1f2328">Tsukumi</text>
+  <rect x="193" y="92" width="10" height="31" rx="2" fill="#0d9488" class="cursor"/>
+  <text x="214" y="119" class="mono" font-size="14" fill="#6e7781">@Tsukumi233</text>
+
+  <text x="32" y="150" class="sans" font-size="13.5" fill="#24292f">AI Coding Agents · Hardware &amp; Desktop Tooling · Open Source</text>
+
+  <text x="32" y="175" class="mono" font-size="11.5"><tspan fill="#57606a">Coding @ USTC</tspan><tspan fill="#afb8c1"> · </tspan><tspan fill="#0d9488">blog.hotaron.top</tspan><tspan fill="#afb8c1"> · </tspan><tspan fill="#57606a">localhost</tspan></text>
+
+  <!-- Right Mini Code Card -->
+  <rect x="526" y="56" width="244" height="122" rx="9" fill="url(#panel-light)" stroke="#d0d7de" stroke-width="1"/>
+  <text x="542" y="75" class="mono" font-size="10.5" fill="#6e7781">// focus.index</text>
+  <text x="754" y="75" text-anchor="end" class="mono" font-size="10" fill="#8c959f">KT</text>
+  <line x1="542" y1="84" x2="754" y2="84" stroke="#e5e9ef" stroke-width="1"/>
+
+  <circle cx="548" cy="103" r="3.5" fill="#0d9488"/>
+  <text x="560" y="107" class="mono" font-size="11.5" fill="#1f2328">AI Agents &amp; Skills</text>
+
+  <circle cx="548" cy="125" r="3.5" fill="#2563eb"/>
+  <text x="560" y="129" class="mono" font-size="11.5" fill="#1f2328">Hardware &amp; Tooling</text>
+
+  <circle cx="548" cy="147" r="3.5" fill="#7c3aed"/>
+  <text x="560" y="151" class="mono" font-size="11.5" fill="#1f2328">Open Source PRs</text>
+
+  <text x="542" y="170" class="mono" font-size="10.5"><tspan fill="#7c3aed">return</tspan><tspan fill="#57606a"> Status.</tspan><tspan fill="#0d9488">BUILDING</tspan></text>
+</svg>
